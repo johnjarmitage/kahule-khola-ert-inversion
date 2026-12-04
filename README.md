@@ -29,10 +29,10 @@ Example with all three seasons:
 
 ```bash
 python site-specific-inversions/find_optimal_lambda.py \
-  --before pyGIMLi_files/before_ISM_2023/8_beforeISM.ohm \
-  --during pyGIMLi_files/during_ISM_2023/6010_duringISM.ohm \
-  --after pyGIMLi_files/after_ISM_2022/6010_afterISM.ohm \
-  --name ERT6010_ListiRidge \
+  --before pyGIMLi_files/before_ISM_2023/9_beforeISM.ohm \
+  --during pyGIMLi_files/during_ISM_2023/6011_duringISM.ohm \
+  --after pyGIMLi_files/after_ISM_2022/6011_afterISM.ohm \
+  --name ERT6010_Gumba \
   --paradepth 30
 ```
 
