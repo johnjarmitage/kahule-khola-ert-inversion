@@ -1,0 +1,11 @@
+name: ert-inversion
+channels:
+  - conda-forge
+  - gimli
+dependencies:
+  - python>=3.12,<3.13
+  - matplotlib
+  - pandas
+  - numpy
+  - pygimli
+  - pyvista
