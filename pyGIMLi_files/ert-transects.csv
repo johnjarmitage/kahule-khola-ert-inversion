@@ -1,0 +1,9 @@
+ERTname,ERTnumber,Bmfile,Amlambda,Bmlambda,Dmlambda,Bmflip,Dmflip,Amflip
+ListiRidge,6010,8_beforeISM_adjusted,5,5,5,FALSE,FALSE,FALSE
+Gumba,6011,9_beforeISM,5,5,5,TRUE,TRUE,FALSE
+Meadow,6012,10_beforeISM,4,4,4,FALSE,FALSE,FALSE
+FilledGully,6013,6_beforeISM,4,4,4,FALSE,FALSE,FALSE
+GullyListi_WesternSide,6014,11_beforeISM,5,5,-999,FALSE,FALSE,FALSE
+KahuleVillage,6015,12_beforeISM,4,4,-999,FALSE,FALSE,FALSE
+Outlet,6020,20_beforeISM,8,8,-999,FALSE,FALSE,FALSE
+Outcrop,6016-6018,combined_profiles_beforeISM,-999,11,7,TRUE,TRUE,FALSE
