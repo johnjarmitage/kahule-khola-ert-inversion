@@ -162,7 +162,8 @@ def main():
             print(f"  {season.capitalize():6s} lambda={lam:g}, RelRMS={relrms:.4g}, Chi2={chi2:.4g}")
 
             if first_inversion:
-                # Save the parameter mesh nodes and triangles for later plotting.
+                # Save the coverage, mesh nodes and triangles for later plotting.
+                coverage = np.asarray(manager.coverage(), dtype=float).copy()
                 para_mesh = manager.paraDomain
                 mesh_nodes = np.asarray([node.pos() for node in para_mesh.nodes()])
                 triangles = np.asarray([
@@ -197,6 +198,7 @@ def main():
             weights=weights,
             models=models,
             ensemble_model=ensemble_model,
+            coverage=coverage,
             cell_centers=cell_centers,
             rmse_scale=args.rmse_scale,
             mesh_nodes=mesh_nodes,
