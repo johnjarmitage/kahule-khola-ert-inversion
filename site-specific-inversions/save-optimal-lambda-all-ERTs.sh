@@ -6,7 +6,7 @@ set -u
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 PYGIMLI_DIR="/home/irsrvshare3/R16/hydrogeom/kahule-kola/ert-inversion/"
 DATA_DIR="${PYGIMLI_DIR}/pyGIMLi_files"
-OUTPUT_DIR="${PYGIMLI_DIR}/site-specific-inversions-output/optimal-models"
+OUTPUT_DIR="${PYGIMLI_DIR}/site-specific-inversions-blocky-output/optimal-models"
 PYTHON="${PYTHON:-python}"
 FAILED=0
 
@@ -25,6 +25,7 @@ run_location() {
         --lambda "$lambda" \
         --paradepth "$paradepth" \
         --output-dir "$OUTPUT_DIR" \
+        --blocky \
         > "${SCRIPT_DIR}/logs/log_save_optimal_model_${name}.txt" 2>&1; then
         echo "Completed ${name}"
     else

@@ -3,7 +3,7 @@ channels:
   - conda-forge
   - gimli
 dependencies:
-  - python>=3.12,<3.13
+  - python>=3.11,<3.12
   - matplotlib
   - pandas
   - numpy
