@@ -1,0 +1,12 @@
+# quick solution - pygimli and pyvista are not running on the same python version.
+name: ert-plotting
+channels:
+  - conda-forge
+  - gimli
+dependencies:
+  - python>=3.12,<3.13
+  - matplotlib
+  - pandas
+  - numpy
+  - pygimli
+  - pyvista
