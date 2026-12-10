@@ -36,7 +36,7 @@ run_location() {
         "$@" \
         --name "$name" \
         --paradepth "$paradepth" \
-        --lambda_min 1.0 \
+        --lambda_min 3.0 \
         --lambda_max 20.0 \
         --output-dir "$OUTPUT_DIR" \
         > "${OUTPUT_DIR}/log_${name}.txt" 2>&1; then

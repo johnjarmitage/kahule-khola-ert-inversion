@@ -164,7 +164,6 @@ site-specific-inversions/8_beforeISM_data.png
 site-specific-inversions/8_beforeISM_filter_stages.png
 site-specific-inversions/8_beforeISM_filtered.ohm
 site-specific-inversions/__pycache__/
-site-specific-inversions/filter_ert_data.py
 site-specific-inversions/find-optimal-lambda-all-ERTs.sh
 site-specific-inversions/logs/
 site-specific-inversions/plot_ert_data.py

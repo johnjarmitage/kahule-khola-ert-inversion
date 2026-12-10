@@ -35,24 +35,24 @@ run_location() {
     fi
 }
 
-run_location "ERT6011_Gumba" 5 30 \
-    --before "${DATA_DIR}/before_ISM_2023/9_beforeISM.ohm" \
-    --during "${DATA_DIR}/during_ISM_2023/6011_duringISM.ohm" \
-    --after "${DATA_DIR}/after_ISM_2022/6011_afterISM.ohm"
+#run_location "ERT6011_Gumba" 5 30 \
+#    --before "${DATA_DIR}/before_ISM_2023/9_beforeISM.ohm" \
+#    --during "${DATA_DIR}/during_ISM_2023/6011_duringISM.ohm" \
+#    --after "${DATA_DIR}/after_ISM_2022/6011_afterISM.ohm"
 
-run_location "ERT6012_Meadow" 4 60 \
-    --before "${DATA_DIR}/before_ISM_2023/10_beforeISM.ohm" \
-    --during "${DATA_DIR}/during_ISM_2023/6012_duringISM.ohm" \
-    --after "${DATA_DIR}/after_ISM_2022/6012_afterISM.ohm"
+#run_location "ERT6012_Meadow" 4 60 \
+#    --before "${DATA_DIR}/before_ISM_2023/10_beforeISM.ohm" \
+#    --during "${DATA_DIR}/during_ISM_2023/6012_duringISM.ohm" \
+#    --after "${DATA_DIR}/after_ISM_2022/6012_afterISM.ohm"
 
-run_location "ERT6013_FilledGully" 4 80 \
-    --before "${DATA_DIR}/before_ISM_2023/6_beforeISM.ohm" \
-    --during "${DATA_DIR}/during_ISM_2023/6013_duringISM.ohm" \
-    --after "${DATA_DIR}/after_ISM_2022/6013_afterISM.ohm"
+#run_location "ERT6013_FilledGully" 4 80 \
+#    --before "${DATA_DIR}/before_ISM_2023/6_beforeISM.ohm" \
+#    --during "${DATA_DIR}/during_ISM_2023/6013_duringISM.ohm" \
+#    --after "${DATA_DIR}/after_ISM_2022/6013_afterISM.ohm"
 
-run_location "ERT6015_KahuleVillage" 4 60 \
-    --before "${DATA_DIR}/before_ISM_2023/12_beforeISM.ohm" \
-    --after "${DATA_DIR}/after_ISM_2022/6015_afterISM.ohm"
+#run_location "ERT6015_KahuleVillage" 4 60 \
+#    --before "${DATA_DIR}/before_ISM_2023/12_beforeISM.ohm" \
+#    --after "${DATA_DIR}/after_ISM_2022/6015_afterISM.ohm"
 
 run_location "ERT6020_Outlet" 8 30 \
     --before "${DATA_DIR}/before_ISM_2023/20_beforeISM.ohm" \
